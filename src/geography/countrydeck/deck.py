@@ -51,6 +51,7 @@ from geography.features.deck import (
 )
 from geography.features.kinds import Kind
 from geography.naming import answer_path, slugify
+from geography.photo_cards import recognisable
 
 logger = logging.getLogger(__name__)
 PROVINCE_MODEL_ID = 1_730_418_570
@@ -189,7 +190,7 @@ class CountryDeckBuilder:
     def add_place(self, document: dict, in_places: set[str]) -> None:
         root = f"country_decks/{self.meta['code']}"
         kind = Kind(document["kind"])
-        photo_card = bool(document["photo"]) and kind in PHOTO_CARD_KINDS and not document.get("natural_site")
+        photo_card = recognisable(document) and kind in PHOTO_CARD_KINDS and not document.get("natural_site")
         values = {
             "Id": document["key"], "Name": escaped(document["name"]), "Native": escaped(document["native"]), "NativeAudio": self.spoken(document["native"]), "Kind": escaped(document["kind"]),
             "Map": self.media.image(f"{root}/{document['map']}", "map") if document["map"] else "",

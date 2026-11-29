@@ -28,6 +28,7 @@ from geography.deck import (
     stable_id,
 )
 from geography.features.kinds import Kind
+from geography.photo_cards import recognisable
 
 DECK_NAME = "Ultimate Places"
 PLACE_MODEL_ID = 1_730_418_564
@@ -177,7 +178,7 @@ class PlacesDeckBuilder:
             "Name": html.escape(document["name"]),
             "Kind": html.escape(document["kind"]),
             "Map": self.media.image(document["map"], "map"),
-            "Photo": self.media.image(document["photo"]["file"], "photo") if document["photo"] else "",
+            "Photo": self.media.image(document["photo"]["file"], "photo") if recognisable(document) else "",
             "Details": details_html(document) + links(search_query(document), document["qid"], english=bool(document["wikipedia"])),
         }
         ords = [ord for ord, template in enumerate(TEMPLATES) if values[template.requires]]
