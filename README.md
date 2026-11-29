@@ -110,7 +110,7 @@ to zoom in, as in Ultimate Countries.
 | Question | Answer |
 |---|---|
 | the map, with the kind of place (MOUNTAIN RANGE, DESERT…) and, when the place has one, its photo inside the magnifying circle (in the corner when the map has no magnifier) | its name, with countries, one fact, a one-sentence description from Wikipedia and, for landmarks, the city and when it was built |
-| a photo (mountains, volcanoes, waterfalls, canyons, reefs, rainforests, canals and landmarks) | its name, kind, map and the same details |
+| a photo (mountains, volcanoes, waterfalls, canyons, reefs, rainforests, canals and landmarks), unless the photo is too hard to recognise, as with most canals and excavated ruins; those keep their photo in the map's magnifier | its name, kind, map and the same details |
 
 <p>
   <img src="docs/samples/places-map.webp" width="49%" alt="Map card for Mount Everest, with the Himalayas around it">
