@@ -79,7 +79,7 @@ def parse_args() -> argparse.Namespace:
     places_deck = commands.add_parser("places-deck", help="build the Ultimate Places Anki deck")
     places_deck.add_argument("--data-dir", type=pathlib.Path, default=DATA_DIR)
     places_deck.add_argument("--output", type=pathlib.Path, default=PLACES_DECK_FILE)
-    places_deck.add_argument("--plain-photos", action="store_true", help="use the photos as downloaded, without automatic tone correction")
+    places_deck.add_argument("--plain-photos", action="store_true", help="leave out the automatic tone correction of photos")
 
     country = commands.add_parser("country", help="collect the data and maps for one country's own deck, by ISO alpha-3 code")
     country.add_argument("code")
@@ -98,7 +98,7 @@ def parse_args() -> argparse.Namespace:
     country_deck = commands.add_parser("country-deck", help="build the Anki deck of one country")
     country_deck.add_argument("code")
     country_deck.add_argument("--output", type=pathlib.Path)
-    country_deck.add_argument("--plain-photos", action="store_true", help="use the photos as downloaded, without automatic tone correction")
+    country_deck.add_argument("--plain-photos", action="store_true", help="leave out the automatic tone correction of photos")
 
     country_audio = commands.add_parser("country-audio", help="speak the native names of one country's deck")
     country_audio.add_argument("code")

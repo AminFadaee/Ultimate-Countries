@@ -104,3 +104,14 @@ def test_refreshing_photos_records_the_new_photo_redraws_its_map_and_credits_it(
     assert drawn == [False]
     assert (tmp_path / "places" / "photos" / "taj_mahal.jpg").read_bytes() == b"chosen"
     assert f"page:{CHOSEN}" in (tmp_path / "places" / "CREDITS.md").read_text()
+
+
+def test_a_photo_downloaded_again_keeps_its_own_source_rather_than_the_first_wikidata_image(tmp_path):
+    places = collector(tmp_path)
+    other = file_url("File:Another view.jpg")
+    saved = taj(photo=Photo("places/photos/taj_mahal.jpg", DEFAULT, "Author", "CC BY-SA 4.0", "https://licence", f"page:{DEFAULT}"))
+    places.paths.features.mkdir(parents=True)
+    (places.paths.features / "taj_mahal.json").write_text(json.dumps(document(saved)))
+    feature = taj()
+    feature.images = [other, DEFAULT]
+    assert collect_photo(places, feature) == [(DEFAULT, True)]

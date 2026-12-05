@@ -9,8 +9,10 @@ from dataclasses import dataclass, replace
 from datetime import date
 
 import genanki
+from PIL import Image
 
 from geography.cards import Answer, CardType, Context, answers, shared_context
+from geography.images import compact_photo
 from geography.models import CityRole
 from geography.naming import slugify
 from geography.tone import auto_tone
@@ -284,7 +286,7 @@ FACTS_CSS = """
 """
 
 MAP_ZOOM_CSS = """
-.map img { cursor: zoom-in; }
+.map img, .photo img { cursor: zoom-in; }
 .zoom-overlay { position: fixed; inset: 0; z-index: 1000; overflow: auto; background: rgba(0, 0, 0, .88); cursor: grab;
   -webkit-overflow-scrolling: touch; }
 .zoom-overlay.dragging { cursor: grabbing; }
@@ -292,7 +294,7 @@ MAP_ZOOM_CSS = """
 .zoom-stage img { margin: auto; max-width: none; max-height: none; }
 """
 
-MAP_ZOOM_HINT = "<p>Tap a map to zoom in on that spot; drag to look around and tap again to close.</p>"
+MAP_ZOOM_HINT = "<p>Tap a map or a photo to zoom in on that spot; drag to look around and tap again to close.</p>"
 
 MAP_ZOOM_SCRIPT = """
 <script>
@@ -346,7 +348,7 @@ MAP_ZOOM_SCRIPT = """
     });
   }
 
-  root.querySelectorAll(".map img").forEach(function (image) {
+  root.querySelectorAll(".map img, .photo img").forEach(function (image) {
     image.addEventListener("click", function (event) {
       event.stopPropagation();
       open(image, event);
@@ -431,9 +433,8 @@ class MediaLibrary:
             self.missing.append(source)
             return ""
         target = self.build_dir / f"{self.prefix}-{kind}-{slugify(source.stem)}{source.suffix}"
-        toned = kind == "photo" and self.tone_photos
-        if toned or not target.exists() or target.stat().st_mtime < source.stat().st_mtime:
-            self._prepare(source, target, toned)
+        if kind == "photo" or not target.exists() or target.stat().st_mtime < source.stat().st_mtime:
+            self._prepare(source, target, kind)
         self.files.append(str(target))
         return f'<img src="{target.name}">'
 
@@ -447,9 +448,13 @@ class MediaLibrary:
         self.files.append(str(target))
         return f'<a class="speak" onclick="this.nextElementSibling.play()">&#9654;</a><audio preload="none" src="{target.name}"></audio>'
 
-    def _prepare(self, source: pathlib.Path, target: pathlib.Path, toned: bool) -> None:
+    def _prepare(self, source: pathlib.Path, target: pathlib.Path, kind: str) -> None:
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_bytes(auto_tone(source.read_bytes()) if toned else source.read_bytes())
+        if kind != "photo":
+            target.write_bytes(source.read_bytes())
+            return
+        with Image.open(source) as image:
+            target.write_bytes(compact_photo(auto_tone(image) if self.tone_photos else image))
 
 
 class DeckBuilder:

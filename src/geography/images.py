@@ -1,3 +1,4 @@
+import io
 import pathlib
 from typing import BinaryIO
 
@@ -6,6 +7,8 @@ from PIL import Image, ImageColor
 MAP_WIDTH = 2000
 MAP_COLORS = 64
 PALETTE_SIZE = 256
+PHOTO_SIDE = 1600
+PHOTO_QUALITY = 80
 
 
 def save_compact(source: BinaryIO | pathlib.Path, target: pathlib.Path, keep: tuple[str, ...] = ()) -> None:
@@ -20,3 +23,11 @@ def save_compact(source: BinaryIO | pathlib.Path, target: pathlib.Path, keep: tu
     reference = Image.new("P", (1, 1))
     reference.putpalette(palette)
     small.quantize(palette=reference, dither=Image.Dither.NONE).save(target, optimize=True)
+
+
+def compact_photo(image: Image.Image) -> bytes:
+    fitted = image.convert("RGB")
+    fitted.thumbnail((PHOTO_SIDE, PHOTO_SIDE), Image.LANCZOS)
+    output = io.BytesIO()
+    fitted.save(output, "JPEG", quality=PHOTO_QUALITY, optimize=True, progressive=True)
+    return output.getvalue()

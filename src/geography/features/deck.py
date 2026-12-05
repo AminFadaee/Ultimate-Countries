@@ -38,9 +38,9 @@ MIN_NOTABLE_HEIGHT_M = 20
 FIELDS = ("Id", "Name", "Kind", "Map", "Photo", "Details")
 PLACES_CSS = CSS + """
 .blurb { margin-top: 12px; font-size: 15px; line-height: 1.45; color: var(--info); }
-.photo img { width: auto; max-width: 100%; max-height: 260px; object-fit: contain; border-radius: 6px; }
+.photo img { width: auto; max-width: 100%; max-height: 380px; object-fit: contain; border-radius: 6px; }
 .photo-front { display: grid; place-items: center; min-height: 260px; }
-.photo-front .photo img { max-height: 420px; }
+.photo-front .photo img { max-height: 60vh; }
 .photo + .map { margin-top: 10px; }
 .kind-name { color: var(--kind); font-weight: 600; }
 .nightMode .kind-name, .night_mode .kind-name { filter: brightness(1.6); }

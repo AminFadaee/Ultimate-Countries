@@ -9,7 +9,7 @@ from geography.sources.http import TIMEOUT
 
 API_URL = "https://commons.wikimedia.org/w/api.php"
 FILE_PATH_URL = "http://commons.wikimedia.org/wiki/Special:FilePath/"
-THUMB_WIDTH = 640
+PHOTO_SIDE = 1600
 ATTEMPTS = 5
 BACKOFF_SECONDS = 10
 PAUSE_SECONDS = 2
@@ -66,7 +66,7 @@ def plain(markup: str) -> str:
 
 def describe_image(session: requests.Session, image_url: str, screened: bool = True) -> CommonsImage | None:
     params = {"action": "query", "titles": file_title(image_url), "prop": "imageinfo|categories", "iiprop": "url|extmetadata",
-              "iiurlwidth": THUMB_WIDTH, "cllimit": "max", "format": "json"}
+              "iiurlwidth": PHOTO_SIDE, "iiurlheight": PHOTO_SIDE, "cllimit": "max", "format": "json"}
     page = next(iter(get_with_retries(session, API_URL, params=params).json()["query"]["pages"].values()))
     categories = " ".join(category["title"] for category in page.get("categories", []))
     if screened and NOT_A_PHOTO.search(f"{page['title']} {categories}"):

@@ -1,5 +1,3 @@
-import io
-
 import numpy as np
 from PIL import Image, ImageEnhance, ImageFilter
 
@@ -10,21 +8,16 @@ TARGET_MEAN = 0.45
 MEAN_RANGE = (0.32, 0.66)
 GAMMA_RANGE = (0.75, 1.3)
 DULL_SATURATION = 0.18
-JPEG_QUALITY = 92
 
 
-def auto_tone(data: bytes) -> bytes:
-    image = Image.open(io.BytesIO(data)).convert("RGB")
-    pixels = np.asarray(image, dtype=np.float32) / 255
+def auto_tone(image: Image.Image) -> Image.Image:
+    pixels = np.asarray(image.convert("RGB"), dtype=np.float32) / 255
     pixels = stretched(pixels)
     pixels = brightened(pixels)
     toned = Image.fromarray((pixels * 255).round().astype(np.uint8))
     if mean_saturation(toned) < DULL_SATURATION:
         toned = ImageEnhance.Color(toned).enhance(1.2)
-    toned = toned.filter(ImageFilter.UnsharpMask(radius=1.5, percent=40, threshold=3))
-    output = io.BytesIO()
-    toned.save(output, "JPEG", quality=JPEG_QUALITY)
-    return output.getvalue()
+    return toned.filter(ImageFilter.UnsharpMask(radius=1.5, percent=40, threshold=3))
 
 
 def stretched(pixels: np.ndarray) -> np.ndarray:

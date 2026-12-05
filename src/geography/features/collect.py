@@ -294,7 +294,8 @@ class PlacesCollector:
         stored = known is not None and known.file == relative and (self.paths.root / relative).exists()
         if known and stored and known.page and (known.source == chosen if chosen else known.source in feature.images):
             return known
-        for source in dict.fromkeys([chosen, *feature.images] if chosen else feature.images):
+        kept = known.source if known and known.source in feature.images else None
+        for source in dict.fromkeys(filter(None, [chosen or kept, *feature.images])):
             try:
                 image = commons.describe_image(self.session, source, screened=source != chosen)
                 if image is None:

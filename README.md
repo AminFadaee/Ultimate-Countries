@@ -41,7 +41,7 @@ The maps of thirty-five small island countries and territories are framed by han
 
 The country maps of Melanesia, Micronesia and Polynesia also draw the Equator and the International Date Line from Natural Earth wherever they cross the map, each named next to the line where it passes closest to the country; a line with no clear spot for its name is left off. Where such a map rings its islands without a magnifier (Kiribati, Micronesia, the Marshall Islands, Tokelau, Tonga, Tuvalu), every island in view gets a ring, and rings that would overlap merge into one, so Kiritimati is ringed as well as the Gilbert Islands. `uv run geography country-maps` redraws those maps, or the countries whose codes you pass.
 
-Tap or click a map to zoom in on that spot; drag to look around, and tap again to close. This works on every map in all decks.
+Tap or click a map or a photo to zoom in on that spot; drag to look around, and tap again to close. This works on every map and photo in all decks.
 
 The back of every card in all decks ends with a row of small links that open in your browser: the Wikipedia article, a Google
 Images search, a YouTube search and the place on Google Maps. The country decks add the article in the country's language
@@ -100,7 +100,7 @@ you import an update.
 
 A second deck about the world's geography beyond borders: 386 places, each drawn on a map with its real outline,
 coloured by kind (snowy white for mountains, orange for deserts, blue for water, green for lowlands and so on). Tap a map
-to zoom in, as in Ultimate Countries.
+or a photo to zoom in, as in Ultimate Countries.
 
 **Get the deck:** [on AnkiWeb](https://ankiweb.net/shared/info/216393289), or download `ultimate_places.apkg` from the
 [latest release](https://github.com/AminFadaee/Ultimate-Countries/releases/latest).
@@ -194,7 +194,7 @@ never look like a river card:
 
 Countries are computed from the shapes: the countries that hold a share of an area, border a sea or lake, contain a point or are
 crossed by a line or river. A country that Wikidata names for a place is added only if it lies within 50 km of it. Continents come from the Natural Earth continent shapes, so Siberia is in Asia and Martinique in the Americas. Facts (heights, lengths, areas) come from Wikidata, converted to metric; build dates and cultures
-from the Wikipedia infobox; the sentence on the back of each card from the English Wikipedia summary; photos from Wikimedia Commons, normally the place's Wikidata image, or the Commons file chosen for it in `data/photo_overrides.json` (by Wikidata id, shared by all decks; remove an entry to go back to the Wikidata image), with their author and licence recorded in `data/places/CREDITS.md`; when a deck is built, each photo gets an automatic contrast and brightness correction only if it looks flat, dark or washed out (`--plain-photos` on `places-deck` and `country-deck` keeps the originals). A place inside a disputed area is listed with its city only, not a country.
+from the Wikipedia infobox; the sentence on the back of each card from the English Wikipedia summary; photos from Wikimedia Commons, normally the place's Wikidata image, or the Commons file chosen for it in `data/photo_overrides.json` (by Wikidata id, shared by all decks; remove an entry to go back to the Wikidata image), with their author and licence recorded in `data/places/CREDITS.md`; when a deck is built, each photo gets an automatic contrast and brightness correction only if it looks flat, dark or washed out (`--plain-photos` on `places-deck` and `country-deck` leaves it out), and is fitted within 1,600 pixels as a JPEG so a deck stays under 100 MB. A place inside a disputed area is listed with its city only, not a country.
 
 ## Country decks
 
