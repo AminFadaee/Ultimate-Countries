@@ -31,7 +31,14 @@
     "Africa"
   ],
   "map": "places/maps/suez_canal.png",
-  "photo": null,
+  "photo": {
+    "file": "places/photos/suez_canal.jpg",
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Iss016e019375.jpg",
+    "author": "NASA",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Iss016e019375.jpg"
+  },
   "wikipedia": "https://en.wikipedia.org/wiki/Suez_Canal",
   "fame": 177
 }

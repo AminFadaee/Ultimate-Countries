@@ -30,11 +30,11 @@
   "map": "places/maps/ben_nevis.png",
   "photo": {
     "file": "places/photos/ben_nevis.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Ben%20nevis.jpg",
-    "author": "Loek037 at Dutch Wikipedia",
-    "license": "CC BY-SA 3.0",
-    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "page": "https://commons.wikimedia.org/wiki/File:Ben_nevis.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/20250715%20Ben%20Nevis%204.jpg",
+    "author": "HikingisKing",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20250715_Ben_Nevis_4.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Ben_Nevis",
   "fame": 78

@@ -26,11 +26,11 @@
   "map": "places/maps/terracotta_army.png",
   "photo": {
     "file": "places/photos/terracotta_army.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/51714-Terracota-Army.jpg",
-    "author": "xiquinhosilva",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:51714-Terracota-Army.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Group%20of%20soldiers.jpg",
+    "author": "Robin Chen",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Group_of_soldiers.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Terracotta_Army",
   "fame": 90

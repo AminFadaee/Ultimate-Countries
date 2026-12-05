@@ -30,11 +30,11 @@
   "map": "places/maps/angel_falls.png",
   "photo": {
     "file": "places/photos/angel_falls.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/SaltoAngel4.jpg",
-    "author": "Paulo Capiotti",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:SaltoAngel4.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Angel%20Falls%20from%20our%20camp%20-%20Flickr%20-%20davidkjelkerud.jpg",
+    "author": "David Kjelkerud from Stockholm, Sweden",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Angel_Falls_from_our_camp_-_Flickr_-_davidkjelkerud.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Angel_Falls",
   "fame": 93

@@ -30,11 +30,11 @@
   "map": "places/maps/mauna_kea.png",
   "photo": {
     "file": "places/photos/mauna_kea.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Mauna%20Kea10.jpg",
-    "author": "",
-    "license": "CC BY-SA 3.0",
-    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "page": "https://commons.wikimedia.org/wiki/File:Mauna_Kea10.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Mauna%20Kea.jpg",
+    "author": "Aiden Relkoff",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mauna_Kea.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Mauna_Kea",
   "fame": 87

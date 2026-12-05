@@ -31,11 +31,11 @@
   "map": "places/maps/k2.png",
   "photo": {
     "file": "places/photos/k2.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Chogori.jpg",
-    "author": "Zacharie Grossen",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Chogori.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/K2%202006b.jpg",
+    "author": "Svy123",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K2_2006b.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/K2",
   "fame": 112

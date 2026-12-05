@@ -32,11 +32,11 @@
   "map": "places/maps/grand_canyon.png",
   "photo": {
     "file": "places/photos/grand_canyon.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Grand%20Canyon%20view%20from%20Pima%20Point%202010.jpg",
-    "author": "Chensiyuan",
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/A%20glance%20of%20Grand%20Canyon.jpg",
+    "author": "Pawan Singh",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_view_from_Pima_Point_2010.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:A_glance_of_Grand_Canyon.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Grand_Canyon",
   "fame": 116

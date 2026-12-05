@@ -33,7 +33,14 @@
     "Americas"
   ],
   "map": "places/maps/atlantic_forest.png",
-  "photo": null,
+  "photo": {
+    "file": "places/photos/atlantic_forest.jpg",
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Alto%20Cariri%202.jpg",
+    "author": "Marcelino Dias",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alto_Cariri_2.jpg"
+  },
   "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_Forest",
   "fame": 48
 }

@@ -26,11 +26,11 @@
   "map": "places/maps/white_house.png",
   "photo": {
     "file": "places/photos/white_house.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/WhiteHouseSouthFacade.JPG",
-    "author": "Matt H. Wade",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:WhiteHouseSouthFacade.JPG"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/WhiteHouseSouthFacadeHDR.jpg",
+    "author": "HiraV",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:WhiteHouseSouthFacadeHDR.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/White_House",
   "fame": 143

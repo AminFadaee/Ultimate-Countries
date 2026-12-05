@@ -26,11 +26,11 @@
   "map": "places/maps/alhambra.png",
   "photo": {
     "file": "places/photos/alhambra.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Alhambra%20detail.jpg",
-    "author": "Jebulon",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Alhambra_detail.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Patio%20de%20los%20Arrayanes%20Alhambra%2002%202014.jpg",
+    "author": "Tuxyso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Patio_de_los_Arrayanes_Alhambra_02_2014.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Alhambra",
   "fame": 96

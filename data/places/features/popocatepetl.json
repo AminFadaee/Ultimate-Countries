@@ -30,11 +30,11 @@
   "map": "places/maps/popocatepetl.png",
   "photo": {
     "file": "places/photos/popocatepetl.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Mexico-Popocatepetl.jpg",
-    "author": "Jakub Hejtmánek",
-    "license": "CC BY-SA 3.0",
-    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "page": "https://commons.wikimedia.org/wiki/File:Mexico-Popocatepetl.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Iglesia%20de%20Nuestra%20Se%C3%B1ora%20de%20los%20Remedios%2C%20Cholula%2C%20Puebla.jpg",
+    "author": "Comisión Mexicana de Filmaciones from México D. F., México",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Nuestra_Se%C3%B1ora_de_los_Remedios,_Cholula,_Puebla.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Popocat%C3%A9petl",
   "fame": 72

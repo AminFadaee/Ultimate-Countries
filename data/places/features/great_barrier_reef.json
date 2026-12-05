@@ -31,7 +31,14 @@
     "World_Heritage"
   ],
   "map": "places/maps/great_barrier_reef.png",
-  "photo": null,
+  "photo": {
+    "file": "places/photos/great_barrier_reef.jpg",
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/GreatBarrierReef-EO.JPG",
+    "author": "NASA, by MISR",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:GreatBarrierReef-EO.JPG"
+  },
   "wikipedia": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
   "fame": 158
 }

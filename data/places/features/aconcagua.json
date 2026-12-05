@@ -33,11 +33,11 @@
   "map": "places/maps/aconcagua.png",
   "photo": {
     "file": "places/photos/aconcagua.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Aconcagua2016.jpg",
-    "author": "Bjørn Christian Tørrissen",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Aconcagua2016.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Aconcagua%20%28aerial%29.jpg",
+    "author": "Original photo: Beatriz Moisset (talk · contribs)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aconcagua_(aerial).jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Aconcagua",
   "fame": 113

@@ -33,11 +33,11 @@
   "map": "places/maps/mount_kosciuszko.png",
   "photo": {
     "file": "places/photos/mount_kosciuszko.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Kosciuszko%20Townsend.jpg",
-    "author": "John Wormell",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Kosciuszko_Townsend.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20von%20Gu%C3%A9rard%20-%20Mount%20Kosciusko%2C%20seen%20from%20the%20Victorian%20border%20%28Mount%20Hope%20Ranges%29%20-%20Google%20Art%20Project.jpg",
+    "author": "Eugene von Guerard",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_von_Gu%C3%A9rard_-_Mount_Kosciusko,_seen_from_the_Victorian_border_(Mount_Hope_Ranges)_-_Google_Art_Project.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Mount_Kosciuszko",
   "fame": 86

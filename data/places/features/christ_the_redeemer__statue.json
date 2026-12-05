@@ -26,11 +26,11 @@
   "map": "places/maps/christ_the_redeemer__statue.png",
   "photo": {
     "file": "places/photos/christ_the_redeemer__statue.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Christ%20the%20Redeemer%20-%20Cristo%20Redentor.jpg",
-    "author": "Arne Müseler",
-    "license": "CC BY-SA 3.0 de",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/O%20Cristo%20Redentor.JPG",
+    "author": "KátiaLira",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:O_Cristo_Redentor.JPG"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue)",
   "fame": 94

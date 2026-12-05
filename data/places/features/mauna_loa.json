@@ -30,11 +30,11 @@
   "map": "places/maps/mauna_loa.png",
   "photo": {
     "file": "places/photos/mauna_loa.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Mauna%20Loa.jpg",
-    "author": "Gordon Joly",
-    "license": "CC BY-SA 3.0",
-    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "page": "https://commons.wikimedia.org/wiki/File:Mauna_Loa.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Maunakea%20and%20Mauna%20Loa%20%28noirlab-20150328-tbad-overflight1-715%29.tiff",
+    "author": "International Gemini Observatory/NSF’s NOIRLab/AURA/J. Pollard",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maunakea_and_Mauna_Loa_(noirlab-20150328-tbad-overflight1-715).tiff"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Mauna_Loa",
   "fame": 78

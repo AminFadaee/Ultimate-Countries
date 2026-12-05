@@ -30,11 +30,11 @@
   "map": "places/maps/mount_pelee.png",
   "photo": {
     "file": "places/photos/mount_pelee.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/La%20Pel%C3%A9e%20vue%20du%20Carbet.jpg",
-    "author": "",
-    "license": "Public domain",
-    "license_url": "",
-    "page": "https://commons.wikimedia.org/wiki/File:La_Pel%C3%A9e_vue_du_Carbet.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Baie%20de%20Saint%20Pierre.jpeg",
+    "author": "Ze Moudong",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Baie_de_Saint_Pierre.jpeg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Mount_Pel%C3%A9e",
   "fame": 62

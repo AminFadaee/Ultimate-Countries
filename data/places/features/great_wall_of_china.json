@@ -27,11 +27,11 @@
   "map": "places/maps/great_wall_of_china.png",
   "photo": {
     "file": "places/photos/great_wall_of_china.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Great%20Wall%20of%20China%20at%20Jinshanling-edit.jpg",
-    "author": "Severin.stalder",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/GreatWall%202004%20Summer%201A.jpg",
+    "author": "Samxli",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:GreatWall_2004_Summer_1A.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
   "fame": 194

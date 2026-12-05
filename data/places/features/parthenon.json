@@ -26,11 +26,11 @@
   "map": "places/maps/parthenon.png",
   "photo": {
     "file": "places/photos/parthenon.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Parthenon%20in%20Athens.jpg",
-    "author": "Steve Swayne",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Acropolis%2C%20Athens%20GRE.jpg",
+    "author": "Stefano Vigorelli",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Acropolis,_Athens_GRE.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Parthenon",
   "fame": 138

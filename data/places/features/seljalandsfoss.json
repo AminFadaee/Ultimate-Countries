@@ -30,11 +30,11 @@
   "map": "places/maps/seljalandsfoss.png",
   "photo": {
     "file": "places/photos/seljalandsfoss.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Seljalandsfoss%20-%20panoramio%20%287%29.jpg",
-    "author": "Zoran Kurelić Rabko",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Seljalandsfoss_-_panoramio_(7).jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Idyllic%20landscape%20with%20a%20waterfall%20%28Unsplash%29.jpg",
+    "author": "Robert Lukeman robertlukeman",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Idyllic_landscape_with_a_waterfall_(Unsplash).jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Seljalandsfoss",
   "fame": 41

@@ -42,11 +42,11 @@
   "map": "places/maps/amazon_rainforest.png",
   "photo": {
     "file": "places/photos/amazon_rainforest.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Amazon%20Manaus%20forest.jpg",
-    "author": "Phil P Harris.",
-    "license": "CC BY-SA 2.5",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
-    "page": "https://commons.wikimedia.org/wiki/File:Amazon_Manaus_forest.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Amazon%20CIAT%20%284%29.jpg",
+    "author": "Neil Palmer/CIAT",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amazon_CIAT_(4).jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Amazon_rainforest",
   "fame": 101

@@ -26,11 +26,11 @@
   "map": "places/maps/abu_simbel.png",
   "photo": {
     "file": "places/photos/abu_simbel.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Gro%C3%9Fer%20Tempel%20%28Abu%20Simbel%29%2031.jpg",
-    "author": "Olaf Tausch",
-    "license": "Public domain",
-    "license_url": "",
-    "page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_(Abu_Simbel)_31.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Abu%20Simbel%20Great%20Temple%2002.jpg",
+    "author": "Benjamin Inbar",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_Great_Temple_02.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Abu_Simbel",
   "fame": 93

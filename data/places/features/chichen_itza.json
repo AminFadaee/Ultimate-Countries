@@ -27,11 +27,11 @@
   "map": "places/maps/chichen_itza.png",
   "photo": {
     "file": "places/photos/chichen_itza.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Chichen%20Itza%203.jpg",
-    "author": "Daniel Schwen",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/001%20El%20Castillo%20o%20templo%20de%20Kukulkan.%20Chich%C3%A9n%20Itz%C3%A1%2C%20M%C3%A9xico.%20MPLC.jpg",
+    "author": "Manuel de Corselas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:001_El_Castillo_o_templo_de_Kukulkan._Chich%C3%A9n_Itz%C3%A1,_M%C3%A9xico._MPLC.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Chichen_Itza",
   "fame": 110

@@ -27,11 +27,11 @@
   "map": "places/maps/persepolis.png",
   "photo": {
     "file": "places/photos/persepolis.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Gate%20of%20All%20Nations%2C%20Persepolis.jpg",
-    "author": "Alborzagros",
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Persian%20ccity.jpg",
+    "author": "Ahura",
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Gate_of_All_Nations,_Persepolis.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Persian_ccity.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Persepolis",
   "fame": 103

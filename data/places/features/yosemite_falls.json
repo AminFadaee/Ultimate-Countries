@@ -30,11 +30,11 @@
   "map": "places/maps/yosemite_falls.png",
   "photo": {
     "file": "places/photos/yosemite_falls.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Yosemite%20Falls%20Trail%20May%202011%20003.jpg",
-    "author": "King of Hearts",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Yosemite_Falls_Trail_May_2011_003.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Yosemite%20Falls%20%28Upper%20%26%20Lower%29%20%2825069347367%29.jpg",
+    "author": "Mike McBey",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Yosemite_Falls_(Upper_%26_Lower)_(25069347367).jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Yosemite_Falls",
   "fame": 40

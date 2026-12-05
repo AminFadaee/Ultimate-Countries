@@ -27,11 +27,11 @@
   "map": "places/maps/petra.png",
   "photo": {
     "file": "places/photos/petra.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Treasury%2C%20Petra%2C%20Jordan5.jpg",
-    "author": "Diego Delso",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:The_Treasury,_Petra,_Jordan5.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/TreasuryPetra.jpg",
+    "author": "Pieter van Eekeren",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:TreasuryPetra.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Petra",
   "fame": 117

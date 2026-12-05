@@ -33,11 +33,11 @@
   "map": "places/maps/quebrada_de_humahuaca.png",
   "photo": {
     "file": "places/photos/quebrada_de_humahuaca.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Jujuy-Purmamarca-P3120033.JPG",
-    "author": "",
-    "license": "CC BY-SA 3.0",
-    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "page": "https://commons.wikimedia.org/wiki/File:Jujuy-Purmamarca-P3120033.JPG"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Serran%C3%ADa%20de%20Hornocal%20up%20close%20near%20Humahuaca.jpg",
+    "author": "Havardtl",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Serran%C3%ADa_de_Hornocal_up_close_near_Humahuaca.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Quebrada_de_Humahuaca",
   "fame": 50

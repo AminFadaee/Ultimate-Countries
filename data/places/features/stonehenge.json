@@ -27,11 +27,11 @@
   "map": "places/maps/stonehenge.png",
   "photo": {
     "file": "places/photos/stonehenge.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Stonehenge%20Total.jpg",
-    "author": "Stefan Kühn",
-    "license": "CC BY-SA 3.0",
-    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "page": "https://commons.wikimedia.org/wiki/File:Stonehenge_Total.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Stonehenge2007%2007%2030.jpg",
+    "author": "garethwiscombe",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Stonehenge",
   "fame": 135

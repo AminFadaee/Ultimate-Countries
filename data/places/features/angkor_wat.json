@@ -26,11 +26,11 @@
   "map": "places/maps/angkor_wat.png",
   "photo": {
     "file": "places/photos/angkor_wat.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Angkor%20wat%20temple.jpg",
-    "author": "The original uploader was Fuzheado at English Wikipedia.",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Angkor_wat_temple.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Angkor%20Wat%20from%20Phnom%20Bakheng.jpg",
+    "author": "lumoplank",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_from_Phnom_Bakheng.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Angkor_Wat",
   "fame": 138
