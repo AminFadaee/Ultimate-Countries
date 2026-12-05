@@ -24,7 +24,14 @@
     "Asia"
   ],
   "map": "places/maps/kavir_national_park.png",
-  "photo": null,
+  "photo": {
+    "file": "places/photos/kavir_national_park.jpg",
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Siamak%20sabet.jpg",
+    "author": "Siamaksabet",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Siamak_sabet.jpg"
+  },
   "wikipedia": "https://en.wikipedia.org/wiki/Kavir_National_Park",
   "native_wikipedia": "https://fa.wikipedia.org/wiki/%D9%BE%D8%A7%D8%B1%DA%A9_%D9%85%D9%84%DB%8C_%DA%A9%D9%88%DB%8C%D8%B1",
   "fame": 22

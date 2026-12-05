@@ -27,11 +27,11 @@
   "map": "places/maps/bishapur.png",
   "photo": {
     "file": "places/photos/bishapur.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Bishapur%20by%20HADI%2040.jpg",
-    "author": "HADI",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Bishapur_by_HADI_40.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Ceremonial%20Hall%20of%20Bishapur%20%28Kazerun%29%202.jpg",
+    "author": "Behnam9395",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Ceremonial_Hall_of_Bishapur_(Kazerun)_2.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Bishapur",
   "native_wikipedia": "https://fa.wikipedia.org/wiki/%D8%A8%DB%8C%D8%B4%D8%A7%D9%BE%D9%88%D8%B1",

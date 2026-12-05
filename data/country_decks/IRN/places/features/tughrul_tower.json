@@ -26,11 +26,11 @@
   "map": "places/maps/tughrul_tower.png",
   "photo": {
     "file": "places/photos/tughrul_tower.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Borj-toghrul.jpg",
-    "author": "User Zereshk on en.wikipedia",
-    "license": "Public domain",
-    "license_url": "",
-    "page": "https://commons.wikimedia.org/wiki/File:Borj-toghrul.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/058%20%D9%86%D9%85%D8%A7%DB%8C%20%D8%B9%D9%85%D9%88%D9%85%DB%8C%20%D8%A8%D8%B1%D8%AC%20%D8%B7%D8%BA%D8%B1%D9%84%2002.jpg",
+    "author": "نادر مظلومی",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:058_%D9%86%D9%85%D8%A7%DB%8C_%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D8%A8%D8%B1%D8%AC_%D8%B7%D8%BA%D8%B1%D9%84_02.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Toghrol_Tower",
   "native_wikipedia": "https://fa.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%B7%D8%BA%D8%B1%D9%84",

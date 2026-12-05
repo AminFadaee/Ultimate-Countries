@@ -27,11 +27,11 @@
   "map": "places/maps/eram_garden.png",
   "photo": {
     "file": "places/photos/eram_garden.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/DJI%200021%280%29.jpg",
-    "author": "Siamak.ess",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:DJI_0021(0).jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Baghe%20Eram%20Shiraz.jpg",
+    "author": "Arad",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Baghe_Eram_Shiraz.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Eram_Garden",
   "native_wikipedia": "https://fa.wikipedia.org/wiki/%D8%A8%D8%A7%D8%BA_%D8%A7%D8%B1%D9%85",

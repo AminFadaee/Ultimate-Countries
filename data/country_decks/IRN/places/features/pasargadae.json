@@ -27,11 +27,11 @@
   "map": "places/maps/pasargadae.png",
   "photo": {
     "file": "places/photos/pasargadae.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Pasargadae%2C%20Marv%20Dasht%2C%20near%20Shiraz%20-%204-8-2013.jpg",
-    "author": "Soheil Callage",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Pasargadae,_Marv_Dasht,_near_Shiraz_-_4-8-2013.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Pasargad%20audience%20hall.jpg",
+    "author": "Zereshk",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Pasargad_audience_hall.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Pasargadae",
   "native_wikipedia": "https://fa.wikipedia.org/wiki/%D9%BE%D8%A7%D8%B3%D8%A7%D8%B1%DA%AF%D8%A7%D8%AF",
