@@ -30,7 +30,14 @@
     "Europe"
   ],
   "map": "places/maps/ghentterneuzen_canal.png",
-  "photo": null,
+  "photo": {
+    "file": "places/photos/ghentterneuzen_canal.jpg",
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/KanaalGentTerneuzen.JPG",
+    "author": "Friedrich Tellberg",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:KanaalGentTerneuzen.JPG"
+  },
   "wikipedia": "https://en.wikipedia.org/wiki/Ghent%E2%80%93Terneuzen_Canal",
   "native_wikipedia": "https://nl.wikipedia.org/wiki/Kanaal_Gent-Terneuzen",
   "fame": 21

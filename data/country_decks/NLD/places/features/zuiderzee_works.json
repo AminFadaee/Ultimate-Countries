@@ -24,7 +24,14 @@
     "Europe"
   ],
   "map": "places/maps/zuiderzee_works.png",
-  "photo": null,
+  "photo": {
+    "file": "places/photos/zuiderzee_works.jpg",
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Afsluitdijk%2001.JPG",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Afsluitdijk_01.JPG"
+  },
   "wikipedia": "https://en.wikipedia.org/wiki/Zuiderzee_Works",
   "native_wikipedia": "https://nl.wikipedia.org/wiki/Zuiderzeewerken",
   "fame": 25

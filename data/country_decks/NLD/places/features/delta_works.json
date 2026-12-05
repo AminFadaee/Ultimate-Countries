@@ -25,7 +25,14 @@
     "Europe"
   ],
   "map": "places/maps/delta_works.png",
-  "photo": null,
+  "photo": {
+    "file": "places/photos/delta_works.jpg",
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/1-Stormvloedkering%20Hollandse%20IJssel-Algerabrug--DSC%200179.jpg",
+    "author": "Wouter Engler",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:1-Stormvloedkering_Hollandse_IJssel-Algerabrug--DSC_0179.jpg"
+  },
   "wikipedia": "https://en.wikipedia.org/wiki/Delta_Works",
   "native_wikipedia": "https://nl.wikipedia.org/wiki/Deltawerken",
   "fame": 45

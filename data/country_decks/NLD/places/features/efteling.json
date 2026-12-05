@@ -27,11 +27,11 @@
   "map": "places/maps/efteling.png",
   "photo": {
     "file": "places/photos/efteling.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Efteling%20The%20House%20of%20the%20Five%20Senses.jpg",
-    "author": "Rémih",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Efteling_The_House_of_the_Five_Senses.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Winterefteling%20-%20panoramio%20%284%29.jpg",
+    "author": "Ralph van Roosmalen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Winterefteling_-_panoramio_(4).jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Efteling",
   "native_wikipedia": "https://nl.wikipedia.org/wiki/Efteling",

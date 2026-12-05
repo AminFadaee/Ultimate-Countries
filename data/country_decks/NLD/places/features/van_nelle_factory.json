@@ -27,11 +27,11 @@
   "map": "places/maps/van_nelle_factory.png",
   "photo": {
     "file": "places/photos/van_nelle_factory.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Rotterdam%20van%20nelle%20fabriek.jpg",
-    "author": "F.Eveleens",
-    "license": "CC BY 3.0",
-    "license_url": "https://creativecommons.org/licenses/by/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_van_nelle_fabriek.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/VN5%20HDR2.jpg",
+    "author": "Avalphen",
+    "license": "CC BY-SA 3.0 nl",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:VN5_HDR2.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Van_Nelle_Factory",
   "native_wikipedia": "https://nl.wikipedia.org/wiki/Van_Nellefabriek",

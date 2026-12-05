@@ -26,11 +26,11 @@
   "map": "places/maps/artis.png",
   "photo": {
     "file": "places/photos/artis.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/NL-Artis-ingang.jpg",
-    "author": "Dejonkheer",
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/ArtisIngang.jpg",
+    "author": "The original uploader was Mtcv at Dutch Wikipedia.",
     "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:NL-Artis-ingang.jpg"
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:ArtisIngang.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Artis_(zoo)",
   "native_wikipedia": "https://nl.wikipedia.org/wiki/Artis",

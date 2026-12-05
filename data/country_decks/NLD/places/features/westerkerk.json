@@ -26,11 +26,11 @@
   "map": "places/maps/westerkerk.png",
   "photo": {
     "file": "places/photos/westerkerk.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Westerkerk%20interieur%202021.jpg",
-    "author": "Mark de Nijs",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Westerkerk_interieur_2021.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20%28NL%29%2C%20Westerkerk%20--%202015%20--%207186.jpg",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Westerkerk_--_2015_--_7186.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Westerkerk",
   "native_wikipedia": "https://nl.wikipedia.org/wiki/Westerkerk_(Amsterdam)",

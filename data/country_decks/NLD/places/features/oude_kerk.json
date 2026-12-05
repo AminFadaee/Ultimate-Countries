@@ -26,11 +26,11 @@
   "map": "places/maps/oude_kerk.png",
   "photo": {
     "file": "places/photos/oude_kerk.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam-508-Oude%20Kerk-2010-gje.jpg",
-    "author": "Gerd Eichmann",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Amsterdam-508-Oude_Kerk-2010-gje.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20oude%20kerk2.jpg",
+    "author": "Dave1980~commonswiki",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Amsterdam_oude_kerk2.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Oude_Kerk,_Amsterdam",
   "native_wikipedia": "https://nl.wikipedia.org/wiki/Oude_Kerk_(Amsterdam)",

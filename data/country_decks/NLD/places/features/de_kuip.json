@@ -26,11 +26,11 @@
   "map": "places/maps/de_kuip.png",
   "photo": {
     "file": "places/photos/de_kuip.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/StadionFeyenoord.jpg",
-    "author": "Author and original uploader was ART at nl.wikipedia",
-    "license": "Public domain",
-    "license_url": "",
-    "page": "https://commons.wikimedia.org/wiki/File:StadionFeyenoord.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/De%20Kuip%20Rotterdam%20The%20Netherlands.jpg",
+    "author": "R.M.Jaarsma",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:De_Kuip_Rotterdam_The_Netherlands.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/De_Kuip",
   "native_wikipedia": "https://nl.wikipedia.org/wiki/Stadion_Feijenoord",

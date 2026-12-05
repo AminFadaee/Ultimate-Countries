@@ -27,11 +27,11 @@
   "map": "places/maps/philips_stadion.png",
   "photo": {
     "file": "places/photos/philips_stadion.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Philips%20Stadion.jpg",
-    "author": "TaraO",
-    "license": "CC BY 2.5",
-    "license_url": "https://creativecommons.org/licenses/by/2.5",
-    "page": "https://commons.wikimedia.org/wiki/File:Philips_Stadion.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/13-06-29-eindhoven-50mm-66.jpg",
+    "author": "Ralf Roletschek",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:13-06-29-eindhoven-50mm-66.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Philips_Stadion",
   "native_wikipedia": "https://nl.wikipedia.org/wiki/Philips_Stadion",

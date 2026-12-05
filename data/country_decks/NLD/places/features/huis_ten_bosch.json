@@ -26,11 +26,11 @@
   "map": "places/maps/huis_ten_bosch.png",
   "photo": {
     "file": "places/photos/huis_ten_bosch.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Huis%20ten%20bosch.jpg",
-    "author": "Ruben de Rijcke",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Huis_ten_bosch.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Overzicht%20voorgevel%20-%20%27s-Gravenhage%20-%2020358401%20-%20RCE.jpg",
+    "author": "Gerard Dukker",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Overzicht_voorgevel_-_%27s-Gravenhage_-_20358401_-_RCE.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Huis_ten_Bosch",
   "native_wikipedia": "https://nl.wikipedia.org/wiki/Paleis_Huis_ten_Bosch",

@@ -26,11 +26,11 @@
   "map": "places/maps/euromast.png",
   "photo": {
     "file": "places/photos/euromast.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/.00%202435%20Euromast%20-%20Rotterdam.jpg",
-    "author": "W. Bulach",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:.00_2435_Euromast_-_Rotterdam.jpg"
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Abseilen%20vanaf%20de%20Euromast%20in%20Rotterdam%20%2802%29.JPG",
+    "author": "S.J. de Waard",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Abseilen_vanaf_de_Euromast_in_Rotterdam_(02).JPG"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Euromast",
   "native_wikipedia": "https://nl.wikipedia.org/wiki/Euromast",

@@ -27,11 +27,11 @@
   "map": "places/maps/keukenhof.png",
   "photo": {
     "file": "places/photos/keukenhof.jpg",
-    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/NL-keukenhof-10.jpg",
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/NL-keukenhof-01.jpg",
     "author": "Balou46",
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:NL-keukenhof-10.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:NL-keukenhof-01.jpg"
   },
   "wikipedia": "https://en.wikipedia.org/wiki/Keukenhof",
   "native_wikipedia": "https://nl.wikipedia.org/wiki/Keukenhof",

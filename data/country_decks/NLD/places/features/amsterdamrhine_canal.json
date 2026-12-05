@@ -30,7 +30,14 @@
     "Europe"
   ],
   "map": "places/maps/amsterdamrhine_canal.png",
-  "photo": null,
+  "photo": {
+    "file": "places/photos/amsterdamrhine_canal.jpg",
+    "source": "http://commons.wikimedia.org/wiki/Special:FilePath/Tussen%20Driemond%20en%20Weesp%2C%20brug%20over%20Amsterdam%20Rijnkanaal%20foto4%202011-10-23%2013.42-2.JPG",
+    "author": "Michielverbeek",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tussen_Driemond_en_Weesp,_brug_over_Amsterdam_Rijnkanaal_foto4_2011-10-23_13.42-2.JPG"
+  },
   "wikipedia": "https://en.wikipedia.org/wiki/Amsterdam%E2%80%93Rhine_Canal",
   "native_wikipedia": "https://nl.wikipedia.org/wiki/Amsterdam-Rijnkanaal",
   "fame": 26
