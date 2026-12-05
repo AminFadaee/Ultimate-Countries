@@ -15,6 +15,7 @@ from geography.features.kinds import WATER_KINDS, Kind, Shape
 from geography.features.lengths import disagrees
 from geography.features.maps import map_job, render_feature_maps
 from geography.features.model import Feature, Photo
+from geography.features.photo_overrides import load_overrides
 from geography.features.riverart.facts import RiverArt, RiverResearch
 from geography.features.spatial import (
     CLAIM_REACH_M,
@@ -29,6 +30,7 @@ from geography.features.surroundings import (
     Surroundings,
     SurroundingsResearch,
 )
+from geography.features.wikidata import FeatureQueries
 from geography.naming import answer_path, slugify
 from geography.render import EQUAL_AREA, PROJECTABLE_LATITUDE
 from geography.sources import commons
@@ -91,6 +93,7 @@ class PlacesOptions:
     rerender_maps: bool = False
     workers: int = 4
     maps_only: bool = False
+    refresh_photos: bool = False
 
 
 class PlacesCollector:
@@ -102,6 +105,7 @@ class PlacesCollector:
         self.language = language
         self.wikidata = Wikidata(session, QueryCache(QUERY_CACHE))
         self.wikipedia = Wikipedia(session)
+        self.photo_overrides = load_overrides()
 
     def run(self, options: PlacesOptions) -> None:
         if options.maps_only:
@@ -144,6 +148,8 @@ class PlacesCollector:
                                     countries=[countries[name] for name in content["countries"] if name in countries],
                                     photo=Photo(**content["photo"]) if content["photo"] else None))
             slugs[content["key"]] = slug
+        if options.refresh_photos:
+            self._refresh_photos(features, slugs)
         self._draw(features, slugs, options)
         written = {slugs[feature.key]: redrawn(documents[slugs[feature.key]], feature) for feature in features}
         self._complete(written)
@@ -152,6 +158,8 @@ class PlacesCollector:
             text = json.dumps(content, ensure_ascii=False, indent=2) + "\n"
             if path.read_text() != text:
                 path.write_text(text)
+        if options.refresh_photos:
+            self._write_credits(list(written.values()))
         logger.info("Redrew the maps of %d places in %s", len(features), self.paths.features)
 
     def _complete(self, documents: dict[str, dict]) -> None:
@@ -255,21 +263,40 @@ class PlacesCollector:
                 logger.info("Leaving the length of %s empty: Wikidata says %.0f km, its description says otherwise", feature.name, feature.length_km)
                 feature.length_km = None
 
+    def _refresh_photos(self, features: list[Feature], slugs: dict[str, str]) -> None:
+        facts = FeatureQueries(self.wikidata).facts({feature.qid for feature in features if feature.qid})
+        before = {feature.key: feature.photo for feature in features}
+        for feature in features:
+            if feature.qid in facts:
+                feature.images = facts[feature.qid].images
+        self._add_photos(features, slugs)
+        for feature in features:
+            old, new = before[feature.key], feature.photo
+            if (old.source if old else None) == (new.source if new else None):
+                continue
+            logger.info("New photo for %s: %s", feature.name, new.page if new else "none")
+            if old and not new:
+                (self.paths.root / old.file).unlink(missing_ok=True)
+            output = self.paths.maps / f"{slugs[feature.key]}.png"
+            output.unlink(missing_ok=True)
+            answer_path(output).unlink(missing_ok=True)
+
     def _add_photos(self, features: list[Feature], slugs: dict[str, str]) -> None:
         previous = self._previous_photos()
         for feature in features:
-            if feature.kind.spec.photo_card and feature.images:
+            chosen = self.photo_overrides.get(feature.qid or "")
+            if feature.kind.spec.photo_card and (chosen or feature.images):
                 path = self.paths.photos / f"{slugs[feature.key]}.jpg"
-                feature.photo = self._photo_for(feature, path, previous.get(feature.key))
+                feature.photo = self._photo_for(feature, path, previous.get(feature.key), chosen)
 
-    def _photo_for(self, feature: Feature, path: pathlib.Path, known: Photo | None) -> Photo | None:
+    def _photo_for(self, feature: Feature, path: pathlib.Path, known: Photo | None, chosen: str | None = None) -> Photo | None:
         relative = self.paths.relative(path)
         stored = known is not None and known.file == relative and (self.paths.root / relative).exists()
-        if known and stored and known.page and known.source in feature.images:
+        if known and stored and known.page and (known.source == chosen if chosen else known.source in feature.images):
             return known
-        for source in feature.images:
+        for source in dict.fromkeys([chosen, *feature.images] if chosen else feature.images):
             try:
-                image = commons.describe_image(self.session, source)
+                image = commons.describe_image(self.session, source, screened=source != chosen)
                 if image is None:
                     continue
                 if not (stored and known.source == source):
@@ -356,8 +383,11 @@ class PlacesCollector:
             text = json.dumps(content, ensure_ascii=False, indent=2) + "\n"
             if not path.exists() or path.read_text() != text:
                 path.write_text(text)
-        (self.paths.root / "places" / "CREDITS.md").write_text(credits(list(documents.values())))
+        self._write_credits(list(documents.values()))
         return len(documents)
+
+    def _write_credits(self, documents: list[dict]) -> None:
+        (self.paths.root / "places" / "CREDITS.md").write_text(credits(documents))
 
 
 def measure(shape) -> float:
@@ -433,6 +463,8 @@ def with_common_names(documents: dict[str, dict]) -> None:
 
 def redrawn(content: dict, feature: Feature) -> dict:
     kept = {key: value for key, value in content.items() if key not in REDRAWN_EXTRAS and key != "map"}
+    if "photo" in kept:
+        kept["photo"] = asdict(feature.photo) if feature.photo else None
     researched = {key: feature.extras[key] for key in REDRAWN_EXTRAS if key in feature.extras}
     ordered = {}
     for key, value in kept.items():

@@ -74,6 +74,7 @@ def parse_args() -> argparse.Namespace:
     places.add_argument("--rerender-maps", action="store_true", help="redraw maps that already exist, reusing any whose inputs are unchanged")
     places.add_argument("--workers", type=int, default=PlacesOptions.workers, help="parallel map renderers")
     places.add_argument("--maps-only", action="store_true", help="skip collecting: reuse the saved place data, redo only the river and surroundings research and draw the missing maps (all of them with --rerender-maps). Use it after changing map or surroundings code; it takes minutes instead of an hour")
+    places.add_argument("--photos-only", action="store_true", help="like --maps-only, but first fetch each place's photo again, applying data/photo_overrides.json, and redraw the maps whose photo changed")
 
     places_deck = commands.add_parser("places-deck", help="build the Ultimate Places Anki deck")
     places_deck.add_argument("--data-dir", type=pathlib.Path, default=DATA_DIR)
@@ -87,6 +88,7 @@ def parse_args() -> argparse.Namespace:
     country.add_argument("--rerender-maps", action="store_true", help="redraw maps that already exist, reusing any whose inputs are unchanged")
     country.add_argument("--workers", type=int, default=2, help="parallel map renderers")
     country.add_argument("--maps-only", action="store_true", help="skip collecting: reuse the saved place data, redo only the river and surroundings research and draw the missing maps (all of them with --rerender-maps). Use it after changing map or surroundings code; it takes minutes instead of an hour")
+    country.add_argument("--photos-only", action="store_true", help="like --maps-only, but first fetch each place's photo again, applying data/photo_overrides.json, and redraw the maps whose photo changed")
 
     country_maps = commands.add_parser("country-maps", help="redraw the maps of the given countries (ISO alpha-3 codes) from the exported data, or of every island country with its own framing")
     country_maps.add_argument("codes", nargs="*")
@@ -156,12 +158,13 @@ def main() -> None:
             documents = quality.load_documents(DataPaths(args.data_dir).countries)
             build_deck(documents, args.data_dir, BUILD_DIR, args.output)
         case "places":
-            PlacesCollector(PlacesPaths(args.data_dir), create_session()).run(PlacesOptions(args.rerender_maps, args.workers, args.maps_only))
+            PlacesCollector(PlacesPaths(args.data_dir), create_session()).run(PlacesOptions(args.rerender_maps, args.workers, args.maps_only or args.photos_only, args.photos_only))
         case "places-deck":
             documents = [json.loads(path.read_text()) for path in sorted(PlacesPaths(args.data_dir).features.glob("*.json"))]
             build_places_deck(documents, args.data_dir, BUILD_DIR, args.output, not args.plain_photos)
         case "country":
-            run_country(args.code.upper(), args.language, args.include_overseas, args.rerender_maps, args.workers, maps_only=args.maps_only)
+            run_country(args.code.upper(), args.language, args.include_overseas, args.rerender_maps, args.workers, maps_only=args.maps_only or args.photos_only,
+                        refresh_photos=args.photos_only)
         case "country-deck":
             build_country_deck(args.code.upper(), BUILD_DIR, args.output, tone_photos=not args.plain_photos)
         case "country-maps":

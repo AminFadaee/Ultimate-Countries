@@ -8,6 +8,7 @@ import requests
 from geography.sources.http import TIMEOUT
 
 API_URL = "https://commons.wikimedia.org/w/api.php"
+FILE_PATH_URL = "http://commons.wikimedia.org/wiki/Special:FilePath/"
 THUMB_WIDTH = 640
 ATTEMPTS = 5
 BACKOFF_SECONDS = 10
@@ -26,6 +27,10 @@ SPACES = re.compile(r"\s+")
 
 def file_title(image_url: str) -> str:
     return "File:" + urllib.parse.unquote(image_url.rsplit("/", 1)[-1])
+
+
+def file_url(title: str) -> str:
+    return FILE_PATH_URL + urllib.parse.quote(title.removeprefix("File:").replace("_", " "), safe="")
 
 
 def get_with_retries(session: requests.Session, url: str, **kwargs) -> requests.Response:
@@ -59,12 +64,12 @@ def plain(markup: str) -> str:
     return SPACES.sub(" ", TAGS.sub("", markup)).strip()
 
 
-def describe_image(session: requests.Session, image_url: str) -> CommonsImage | None:
+def describe_image(session: requests.Session, image_url: str, screened: bool = True) -> CommonsImage | None:
     params = {"action": "query", "titles": file_title(image_url), "prop": "imageinfo|categories", "iiprop": "url|extmetadata",
               "iiurlwidth": THUMB_WIDTH, "cllimit": "max", "format": "json"}
     page = next(iter(get_with_retries(session, API_URL, params=params).json()["query"]["pages"].values()))
     categories = " ".join(category["title"] for category in page.get("categories", []))
-    if NOT_A_PHOTO.search(f"{page['title']} {categories}"):
+    if screened and NOT_A_PHOTO.search(f"{page['title']} {categories}"):
         return None
     info = page["imageinfo"][0]
     metadata = info["extmetadata"]
